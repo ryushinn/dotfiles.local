@@ -26,5 +26,11 @@ defaults write com.apple.AppleMultitouchTrackpad TrackpadThreeFingerDrag -bool t
 # enable tap to click
 defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
 
+# keyboard: 🌐/fn key does nothing
+defaults write com.apple.HIToolbox AppleFnUsageType -int 0
+
+# keyboard: tap Caps Lock to switch between ABC and the current input method
+defaults write -g TISRomanSwitchState -int 1
+
 # Third-party apps
 ##################
