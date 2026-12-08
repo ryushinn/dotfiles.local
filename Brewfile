@@ -31,8 +31,6 @@ brew "jq"
 brew "resvg"
 brew "atuin"
 brew "typst"
-cask "claude-code@latest"
-brew "codex"
 
 # casks
 cask "1password"
@@ -53,6 +51,14 @@ cask "folo"
 cask "copilot-cli"
 cask "ghostty"
 cask "iina"
+cask "crisp"
+cask "doubaoime"
+cask "claude-code@latest"
+cask "claude"
+cask "codex"
+cask "chatgpt"
+cask "antigravity-cli"
+cask "antigravity"
 
 # fonts
 cask "font-libertinus"
@@ -60,7 +66,6 @@ cask "font-urw-base35"
 cask "font-dm-sans"
 
 # mac apple store
-mas "CopyLess 2", id: 993841014
 mas "Microsoft Excel", id: 462058435
 mas "Microsoft PowerPoint", id: 462062816
 mas "Microsoft Word", id: 462054704
